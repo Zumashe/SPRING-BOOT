@@ -1,7 +1,4 @@
-//package tz.org.tirdo.zulfa1.Controller;
-//
-//public class MenuController {
-//}
+
 package tz.org.tirdo.zulfa1.Controller;
 
 import jakarta.annotation.Resource;
