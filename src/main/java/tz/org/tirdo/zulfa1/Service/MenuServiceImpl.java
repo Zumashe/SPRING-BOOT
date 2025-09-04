@@ -30,6 +30,7 @@ public class MenuServiceImpl implements MenuService {
         DataResponse<Menu> dataResponse = new DataResponse<>();
         try {
             // Check if menu item with same name exists
+//            logger.error(objectMapper.writeValueAsString(MenuDto));
             Menu existingMenu =null;
             if (existingMenu != null) {
                 throw new Exception("Item name already exists");
@@ -141,6 +142,9 @@ public class MenuServiceImpl implements MenuService {
         }
         return dataResponse;
     }
+
+
+
 
     @Override
     public DataResponse<Menu> deleteMenu(Long id) {
